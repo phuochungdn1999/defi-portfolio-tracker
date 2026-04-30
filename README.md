@@ -1,5 +1,8 @@
 # DeFi Portfolio Tracker
 
+[![CI/CD](https://github.com/phuochungdn1999/defi-portfolio-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/phuochungdn1999/defi-portfolio-tracker/actions/workflows/ci.yml)
+
+
 Full-stack dashboard that tracks ERC-20 token holdings across multiple Ethereum wallets in real time.
 
 **Stack:** Next.js 14 (App Router) + TypeScript frontend, Go backend, Ethereum JSON-RPC, Redis cache.
